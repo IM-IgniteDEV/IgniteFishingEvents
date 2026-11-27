@@ -1,5 +1,7 @@
 # IgniteFishingEvents
 
+More Paper and Folia plugins from Ignited Studios: https://ignitedstudios.dev/plugins
+
 Make fishing finally somehow funny and interesting with powerful events.
 
 ---
